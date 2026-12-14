@@ -1,1 +1,1 @@
-year,univ,dept,gun,track,quota_initial,quota_final,applicants,competition,refill_rank,cut_50,cut_70,cut_unit,kor_70,math_70,inq1_70,inq2_70,eng_70,inq_type_70,avg_pct_published,source
+year,univ,campus,unv_cd,jeonhyeong,is_general,gun,dept,track,quota_initial,quota_carryover,quota_final,competition,applicants_est,refill_rank,conv_50,conv_70,kor_50,math_50,inq1_50,inq2_50,avg_pct_50,hist_50,eng_50,inq_type_50,kor_70,math_70,inq1_70,inq2_70,avg_pct_70,hist_70,eng_70,inq_type_70,cut_70,cut_70_basis,note,source
